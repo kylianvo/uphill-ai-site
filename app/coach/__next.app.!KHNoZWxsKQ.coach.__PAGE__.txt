@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[61304,[],"ClientPageRoot"]
+3:I[2258,["8500","static/chunks/8500-f62a38ff68ab7f42.js","9073","static/chunks/9073-fcd32cfd4499c6f4.js","1572","static/chunks/1572-f9c3324f4eccee24.js","7505","static/chunks/7505-c42ce4577764cc14.js","4560","static/chunks/4560-d3d64e5acc1d563a.js","8594","static/chunks/8594-10996cf43dc52fe0.js","668","static/chunks/668-e04c6e8566119706.js","7093","static/chunks/7093-3420675ff2de459a.js","7184","static/chunks/7184-9c4930ef22e3b4b9.js","8959","static/chunks/8959-b3ccdb7e80bdadf4.js","5888","static/chunks/5888-25abfd977267f5ea.js","4120","static/chunks/4120-d95f0355f2c34077.js","5653","static/chunks/5653-e751b79d1a0ad172.js","8579","static/chunks/8579-3317f7a4f7934bc8.js","3954","static/chunks/3954-9efbd4802e722579.js","1848","static/chunks/1848-40c38640f80c393d.js","1537","static/chunks/app/app/(shell)/coach/page-8356359954415445.js"],"default"]
+6:I[90484,[],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],null,["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"-N952MnwLMiT0-yst14mM"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
